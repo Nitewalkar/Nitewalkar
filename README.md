@@ -1,18 +1,26 @@
-# Nick Jacobs (@Nitewalkar)
+# OwnBox Stack · Modules & Labs
 
-Founder & hands-on builder shipping self-hosted, local-first AI operations consoles and production web applications powered by **Grok Bot**, **Grok Build**, and hybrid local/cloud agents.
+Building **[OwnBox](https://ownbox.ca)** — a self-hosted, local-first AI operations stack, modular web consoles, and production industry labs built with Grok.
 
-### Production Systems (Architecture Overview)
-- **Forge Console ([OwnBox](https://ownbox.ca))** — Self-hosted, local-first AI operations stack with modular business consoles, private local memory, and human-in-the-loop multi-agent workflows.
-- **Ops Console ([Destination Car Care](https://destinationcarcare.ca))** — Live field-service and multi-business operations platform covering work orders, mobile crew portal, POS/dispatch, photo intake, and quoting pipelines.
-- **Family Console** — Private household operations web app with shared routines, chores, schedules, and morning briefs designed for local-first privacy.
-- **Mariweb** — Purpose-built seed-to-sale compliance and operations console for a federally regulated Canadian cannabis producer (Health Canada / CTLS-aligned workflows, daily security and camera-check approvals, batch/lot tracking, and strict network isolation).
-- **E-Commerce ([Sticky Thumbs](https://stickythumbs.ca))** — Production storefront built and operated on the same self-hosted stack.
+## Stack Modules & Production Labs
 
-### Links
-- **Builder Showcase (full redacted overview):** https://ownbox.ca/builders/
-- **OwnBox Live Demo:** https://ownbox.ca/demo
-- **X:** https://x.com/Nitewalkar
+- **OwnBox Forge Core Stack & Modules** — Self-hosted, local-first AI operations platform for small teams: modular web consoles, private local memory on owned hardware, automated workflows, and multi-agent orchestration under explicit human approvals.
+- **Service, Shop & Trades Operations Lab** — Production modules for automotive service/detailing shops and home renovation & trades contractors: job tracking from intake to close, mobile crew portal, POS/dispatch coordination, before-and-after photo intake, and automated quoting pipelines.
+- **Regulated Seed-to-Sale Compliance Lab** — Purpose-built compliance and operations lab for federally regulated Canadian cannabis producers: Health Canada / CTLS-aligned workflows, recorded daily security and camera-check sign-offs, batch and lot traceability from seed to sale, and strict network isolation.
+- **Household & Specialty Storefront Labs** — Local-first modules for private household coordination (shared schedules, morning briefs, recurring and staged chore routines) and self-hosted direct-to-customer retail storefronts.
+
+## Built with Grok
+
+- **Grok Bot** for day-to-day operational coordination, planning, drafting, and routing under human approval.
+- **Grok Build** for shipping small, reviewable production slices without disrupting live workflows.
+- **Hybrid local + cloud agents** splitting repetitive local jobs onto owned hardware and harder reasoning onto Grok.
+
+## Links
+
+- [OwnBox Builder Showcase](https://ownbox.ca/builders/)
+- [OwnBox](https://ownbox.ca) · [Modules](https://ownbox.ca/modules) · [Labs](https://ownbox.ca/labs) · [Demo](https://ownbox.ca/demo)
+
+
 
 
 
